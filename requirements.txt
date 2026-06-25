@@ -1,0 +1,4 @@
+numpy
+opencv-contrib-python
+pyyaml
+# ROS 2 (rclpy, sensor_msgs, geometry_msgs, std_msgs) comes from your ROS 2 install, not pip.
